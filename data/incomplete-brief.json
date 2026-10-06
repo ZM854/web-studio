@@ -1,0 +1,51 @@
+{
+  "customer": {
+    "contact": "   "
+  },
+  "brief": {
+    "site_type": "corporate",
+    "goal": "Помочь посетителю найти филиал, узнать его график и оставить заявку на обслуживание",
+    "audience": "Клиенты сети сервисных центров",
+    "form_required": true
+  },
+  "catalog": [
+    {
+      "work_code": "structure",
+      "name": "Проектирование структуры сайта",
+      "minutes_per_unit": 120
+    },
+    {
+      "work_code": "branch_template",
+      "name": "Подготовка шаблона страницы филиала",
+      "minutes_per_unit": 180
+    },
+    {
+      "work_code": "branch_content",
+      "name": "Наполнение страницы филиала",
+      "minutes_per_unit": 45
+    },
+    {
+      "work_code": "request_form",
+      "name": "Настройка формы заявки",
+      "minutes_per_unit": 90
+    }
+  ],
+  "work_items": [
+    {
+      "work_code": "structure",
+      "quantity": 1
+    },
+    {
+      "work_code": "branch_template",
+      "quantity": 1
+    },
+    {
+      "work_code": "branch_content",
+      "quantity": 3
+    },
+    {
+      "work_code": "request_form",
+      "quantity": 1
+    }
+  ]
+}
