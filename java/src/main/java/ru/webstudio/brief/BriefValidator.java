@@ -3,6 +3,7 @@ package ru.webstudio.brief;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Set;
+import ru.webstudio.input.JsonText;
 import tools.jackson.databind.JsonNode;
 
 public final class BriefValidator {
@@ -20,7 +21,7 @@ public final class BriefValidator {
 
         if (customer == null || !customer.isObject()) {
             issues.add("customer: ожидается объект");
-        } else if (TextFieldRule.trimmedText(customer.path("contact")).isEmpty()) {
+        } else if (JsonText.trimmedText(customer.path("contact")).isEmpty()) {
             issues.add("customer.contact: укажите контакт заказчика");
         }
 
@@ -29,7 +30,7 @@ public final class BriefValidator {
             return issues;
         }
 
-        String siteType = TextFieldRule.trimmedText(brief.path("site_type"));
+        String siteType = JsonText.trimmedText(brief.path("site_type"));
         if (!SITE_TYPES.contains(siteType)) {
             issues.add("brief.site_type: укажите landing, corporate или store");
         }
